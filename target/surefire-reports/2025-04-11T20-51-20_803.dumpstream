@@ -1,0 +1,4 @@
+# Created at 2025-04-11T20:51:21.440
+Boot Manifest-JAR contains absolute paths in classpath 'F:\tutorials\AppiumCucumber-TestNG-9April\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+

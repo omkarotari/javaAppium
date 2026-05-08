@@ -1,0 +1,14 @@
+com\qa\pages\LoginPage.class
+com\qa\pages\ProductDetailsPage.class
+com\qa\stepdef\ProductStepDef.class
+com\qa\stepdef\LoginStepDef.class
+com\qa\pages\MenuPage.class
+com\qa\stepdef\Hooks.class
+com\qa\pages\BasePage$1.class
+com\qa\pages\BasePage.class
+com\qa\pages\BasePage$2.class
+com\qa\pages\SettingsPage.class
+com\qa\runners\MyPixel5API30RunnerTest.class
+com\qa\runners\RunnerBase.class
+com\qa\runners\MyPixel5RunnerTest.class
+com\qa\pages\ProductsPage.class

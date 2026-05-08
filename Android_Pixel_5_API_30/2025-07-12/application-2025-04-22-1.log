@@ -1,0 +1,102 @@
+[Android_Pixel_5 INFO ] 2025-04-22 08:17:58.131 ServerManager:21 - starting appium server
+[Android_Pixel_5 INFO ] 2025-04-22 08:18:05.412 ServerManager:30 - Appium server started
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:18:05.426 ServerManager:30 - Appium server started
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:18:05.429 DriverManager:33 - initializing appium driver
+[Android_Pixel_5 INFO ] 2025-04-22 08:18:05.429 DriverManager:33 - initializing appium driver
+[Android_Pixel_5 INFO ] 2025-04-22 08:18:05.429 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:18:05.429 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:18:05.448 PropertyManager:16 - Loading config properties
+[Android_Pixel_5 INFO ] 2025-04-22 08:18:05.448 PropertyManager:16 - Loading config properties
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:18:05.465 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5 INFO ] 2025-04-22 08:18:05.468 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5 FATAL] 2025-04-22 08:19:23.464 DriverManager:52 - Driver initialization failure! ABORT!!!
+[Android_Pixel_5_API_30 FATAL] 2025-04-22 08:19:43.208 DriverManager:52 - Driver initialization failure! ABORT!!!
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:22:42.970 ServerManager:21 - starting appium server
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:22:47.939 ServerManager:30 - Appium server started
+[Android_Pixel_5 INFO ] 2025-04-22 08:22:47.936 ServerManager:30 - Appium server started
+[Android_Pixel_5 INFO ] 2025-04-22 08:22:47.956 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:22:47.956 DriverManager:33 - initializing appium driver
+[Android_Pixel_5 INFO ] 2025-04-22 08:22:47.957 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:22:47.957 DriverManager:34 - Androidplatform
+[Android_Pixel_5 INFO ] 2025-04-22 08:22:47.981 PropertyManager:16 - Loading config properties
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:22:47.981 PropertyManager:16 - Loading config properties
+[Android_Pixel_5 INFO ] 2025-04-22 08:22:47.982 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:22:47.982 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5 FATAL] 2025-04-22 08:23:06.535 DriverManager:54 - Driver initialization failure! ABORT!!!
+[Android_Pixel_5_API_30 FATAL] 2025-04-22 08:23:06.729 DriverManager:54 - Driver initialization failure! ABORT!!!
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:05.496 ServerManager:21 - starting appium server
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:09.653 ServerManager:30 - Appium server started
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:09.670 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:09.671 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:09.683 PropertyManager:16 - Loading config properties
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:09.685 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:17.085 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:17.087 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:17.088 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 FATAL] 2025-04-22 08:26:18.423 DriverManager:54 - Driver initialization failure! ABORT!!!
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:19.407 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:19.408 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:19.409 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:27.233 BasePage:74 - login with standard_user
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:29.003 BasePage:74 - password is invalidPassword
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:30.124 BasePage:57 - press login button
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:31.055 BasePage:100 - error text is - Username and password do not match any user in this service.
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:31.590 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:31.592 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:31.593 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:37.834 BasePage:74 - login with standard_user
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:39.587 BasePage:74 - password is secret_sauce
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:40.769 BasePage:57 - press login button
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:42.300 BasePage:100 - product page title is - PRODUCTS
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:42.778 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:42.780 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:42.781 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:49.409 BasePage:74 - login with standard_user
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:51.183 BasePage:74 - password is secret_sauce
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:26:52.309 BasePage:57 - press login button
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:27:01.378 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:27:01.380 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:27:01.381 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:27:10.426 BasePage:74 - login with standard_user
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:27:12.353 BasePage:74 - password is secret_sauce
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:27:13.516 BasePage:57 - press login button
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:27:15.800 BasePage:57 - press Sauce Labs Backpack link
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:27:17.502 BasePage:100 - title is: Sauce Labs Backpack
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:35:52.172 ServerManager:21 - starting appium server
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:35:58.998 ServerManager:30 - Appium server started
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:35:59.040 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:35:59.041 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:35:59.074 PropertyManager:16 - Loading config properties
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:35:59.076 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:06.511 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:06.512 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:06.514 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 FATAL] 2025-04-22 08:36:07.625 DriverManager:54 - Driver initialization failure! ABORT!!!
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:08.652 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:08.653 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:08.654 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:15.338 BasePage:74 - login with standard_user
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:17.107 BasePage:74 - password is invalidPassword
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:18.216 BasePage:57 - press login button
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:19.493 BasePage:100 - error text is - Username and password do not match any user in this service.
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:20.020 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:20.021 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:20.023 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:26.205 BasePage:74 - login with standard_user
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:27.927 BasePage:74 - password is secret_sauce
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:29.061 BasePage:57 - press login button
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:30.509 BasePage:100 - product page title is - PRODUCTS
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:31.098 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:31.099 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:31.100 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:38.975 BasePage:74 - login with standard_user
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:40.915 BasePage:74 - password is secret_sauce
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:42.092 BasePage:57 - press login button
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:50.532 DriverManager:33 - initializing appium driver
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:50.532 DriverManager:34 - Androidplatform
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:50.535 CapabilitiesManager:14 - getting capabilities
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:36:58.110 BasePage:74 - login with standard_user
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:37:00.018 BasePage:74 - password is secret_sauce
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:37:01.555 BasePage:57 - press login button
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:37:03.456 BasePage:57 - press Sauce Labs Backpack link
+[Android_Pixel_5_API_30 INFO ] 2025-04-22 08:37:05.151 BasePage:100 - title is: Sauce Labs Backpack

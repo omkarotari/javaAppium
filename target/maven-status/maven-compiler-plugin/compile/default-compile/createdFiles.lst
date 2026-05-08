@@ -1,0 +1,7 @@
+com\qa\utils\utils\PermissionsHandler.class
+com\qa\utils\utils\CapabilitiesManager.class
+com\qa\utils\utils\GlobalParams.class
+com\qa\utils\utils\TestUtils.class
+com\qa\utils\utils\DriverManager.class
+com\qa\utils\utils\PropertyManager.class
+com\qa\utils\utils\ServerManager.class

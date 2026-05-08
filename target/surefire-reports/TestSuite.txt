@@ -1,0 +1,75 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 7, Errors: 0, Skipped: 0, Time elapsed: 58.903 s <<< FAILURE! - in TestSuite
+com.qa.runners.MyPixel5RunnerTest.setUpClass[Android, emulator-5556, Pixel_5, 10001, 11001, iOS, iOS](0)  Time elapsed: 1.976 s  <<< FAILURE!
+java.lang.RuntimeException: java.io.FileNotFoundException: F:\tutorials\AppiumCucumber-TestNG-9April\Android_Pixel_5\Server.log (The system cannot find the path specified)
+Caused by: java.io.FileNotFoundException: F:\tutorials\AppiumCucumber-TestNG-9April\Android_Pixel_5\Server.log (The system cannot find the path specified)
+
+com.qa.runners.MyPixel5RunnerTest.scenario  Time elapsed: 1.981 s  <<< FAILURE!
+java.lang.RuntimeException: java.lang.NullPointerException: Cannot invoke "io.cucumber.testng.TestNGCucumberRunner.provideScenarios()" because the return value of "com.qa.runners.RunnerBase.getRunner()" is null
+Caused by: java.lang.NullPointerException: Cannot invoke "io.cucumber.testng.TestNGCucumberRunner.provideScenarios()" because the return value of "com.qa.runners.RunnerBase.getRunner()" is null
+
+com.qa.runners.MyPixel5RunnerTest.tearDownClass  Time elapsed: 1.996 s  <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "io.cucumber.testng.TestNGCucumberRunner.finish()" because the return value of "com.qa.runners.RunnerBase.getRunner()" is null
+
+com.qa.runners.MyPixel5API30RunnerTest.scenario["Login with invalid password", "Login scenarios"](2)  Time elapsed: 0.889 s  <<< FAILURE!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DELL-PC', ip: '192.168.1.33'
+Caused by: org.openqa.selenium.WebDriverException: 
+java.lang.reflect.InvocationTargetException
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '18.0.1.1'
+Driver info: driver.version: AndroidDriver
+Caused by: java.lang.reflect.InvocationTargetException
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+Caused by: java.net.ConnectException
+Caused by: java.net.ConnectException
+Caused by: java.nio.channels.ClosedChannelException
+
+com.qa.runners.MyPixel5API30RunnerTest.scenario["Login with valid username and  password", "Login scenarios"](3)  Time elapsed: 1.031 s  <<< FAILURE!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DELL-PC', ip: '192.168.1.33'
+Caused by: org.openqa.selenium.WebDriverException: 
+java.lang.reflect.InvocationTargetException
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '18.0.1.1'
+Driver info: driver.version: AndroidDriver
+Caused by: java.lang.reflect.InvocationTargetException
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+Caused by: java.net.ConnectException
+Caused by: java.net.ConnectException
+Caused by: java.nio.channels.ClosedChannelException
+
+com.qa.runners.MyPixel5API30RunnerTest.scenario["Validate product info on Products page", "Product scenarios"](4)  Time elapsed: 0.162 s  <<< FAILURE!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DELL-PC', ip: '192.168.1.33'
+Caused by: org.openqa.selenium.WebDriverException: 
+java.lang.reflect.InvocationTargetException
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '18.0.1.1'
+Driver info: driver.version: AndroidDriver
+Caused by: java.lang.reflect.InvocationTargetException
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+Caused by: java.net.ConnectException
+Caused by: java.net.ConnectException
+Caused by: java.nio.channels.ClosedChannelException
+
+com.qa.runners.MyPixel5API30RunnerTest.scenario["Validate product info on Product Details page", "Product scenarios"](5)  Time elapsed: 0.236 s  <<< FAILURE!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: 'DELL-PC', ip: '192.168.1.33'
+Caused by: org.openqa.selenium.WebDriverException: 
+java.lang.reflect.InvocationTargetException
+Build info: version: '4.31.0', revision: '1ef9f18787*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '18.0.1.1'
+Driver info: driver.version: AndroidDriver
+Caused by: java.lang.reflect.InvocationTargetException
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+Caused by: java.net.ConnectException
+Caused by: java.net.ConnectException
+Caused by: java.nio.channels.ClosedChannelException
+
